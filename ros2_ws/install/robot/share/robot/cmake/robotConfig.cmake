@@ -1,0 +1,1 @@
+/home/user/ros2_ws/build/robot/ament_cmake_core/robotConfig.cmake

@@ -1,0 +1,23 @@
+[0.018s] Invoking command in '/home/user/ros2_ws/build/robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/ros2_ws/build/robot -- -j4 -l4
+[0.191s] Invoked command in '/home/user/ros2_ws/build/robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/user/ros2_ws/build/robot -- -j4 -l4
+[0.205s] Invoking command in '/home/user/ros2_ws/build/robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user/ros2_ws/build/robot
+[0.214s] -- Install configuration: ""
+[0.215s] -- Execute custom install script
+[0.216s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/launch/description_test.launch.xml
+[0.216s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/urdf/robot.urdf
+[0.217s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/ament_index/resource_index/package_run_dependencies/robot
+[0.217s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/ament_index/resource_index/parent_prefix_path/robot
+[0.217s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/environment/ament_prefix_path.sh
+[0.218s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/environment/ament_prefix_path.dsv
+[0.218s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/environment/path.sh
+[0.218s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/environment/path.dsv
+[0.218s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/local_setup.bash
+[0.218s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/local_setup.sh
+[0.219s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/local_setup.zsh
+[0.219s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/local_setup.dsv
+[0.219s] -- Symlinking: /home/user/ros2_ws/install/robot/share/robot/package.dsv
+[0.231s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/ament_index/resource_index/packages/robot
+[0.232s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/cmake/robotConfig.cmake
+[0.232s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/cmake/robotConfig-version.cmake
+[0.232s] -- Up-to-date symlink: /home/user/ros2_ws/install/robot/share/robot/package.xml
+[0.234s] Invoked command in '/home/user/ros2_ws/build/robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/user/ros2_ws/build/robot
